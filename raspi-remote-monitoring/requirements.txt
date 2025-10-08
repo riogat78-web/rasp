@@ -1,0 +1,12 @@
+Flask==2.2.2
+Flask-Cors==3.0.10
+Flask-SocketIO==5.3.0
+opencv-python==4.5.5.64
+numpy==1.21.6
+pyaudio==0.2.11
+requests==2.26.0
+gunicorn==20.1.0
+python-dotenv==0.19.2
+pytest==6.2.5
+pytest-cov==2.12.1
+pytest-mock==3.6.1

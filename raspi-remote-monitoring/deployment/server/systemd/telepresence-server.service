@@ -1,0 +1,13 @@
+[Unit]
+Description=Telepresence Server
+After=network.target
+
+[Service]
+User=your_username
+WorkingDirectory=/path/to/your/raspi-remote-monitoring/server/app
+ExecStart=/usr/bin/python3 -m main
+Restart=always
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

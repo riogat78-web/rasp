@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/app.css') }}">
+    <script src="{{ url_for('static', filename='js/app.js') }}" defer></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Raspberry Pi Kamera Dashboard</h1>
+        </header>
+        <main>
+            <section id="video-stream">
+                <h2>Live Video Stream</h2>
+                <video id="live-video" controls autoplay></video>
+            </section>
+            <section id="camera-controls">
+                <h2>Kamera Steuerung</h2>
+                <button id="capture-photo">Foto aufnehmen</button>
+                <button id="start-stream">Stream starten</button>
+                <button id="stop-stream">Stream stoppen</button>
+            </section>
+            <section id="audio-controls">
+                <h2>Audio Steuerung</h2>
+                <button id="start-audio">Audio starten</button>
+                <button id="stop-audio">Audio stoppen</button>
+            </section>
+            <section id="communication">
+                <h2>Kommunikation</h2>
+                <input type="text" id="message" placeholder="Nachricht eingeben">
+                <button id="send-message">Nachricht senden</button>
+                <div id="chat-log"></div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

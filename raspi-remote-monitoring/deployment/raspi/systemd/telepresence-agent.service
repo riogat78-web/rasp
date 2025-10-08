@@ -1,0 +1,13 @@
+[Unit]
+Description=Telepresence Agent for Raspberry Pi
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/python3 /path/to/raspi_client/app/agent.py
+WorkingDirectory=/path/to/raspi_client/app
+Restart=always
+User=pi
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

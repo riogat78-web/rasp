@@ -1,0 +1,26 @@
+[tool.poetry]
+name = "raspi-remote-monitoring"
+version = "0.1.0"
+description = "A remote monitoring application using Raspberry Pi and a camera."
+authors = ["Your Name <youremail@example.com>"]
+license = "MIT"
+
+[tool.poetry.dependencies]
+python = "^3.8"
+fastapi = "^0.68.0"
+uvicorn = "^0.15.0"
+opencv-python = "^4.5.3.20210927"
+pydantic = "^1.8.2"
+aiohttp = "^3.8.1"
+python-socketio = "^5.5.0"
+python-dotenv = "^0.19.1"
+
+[tool.poetry.dev-dependencies]
+pytest = "^6.2.5"
+httpx = "^0.19.0"
+black = "^21.7b0"
+mypy = "^0.910"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"

@@ -74,7 +74,7 @@ Ensure your Raspberry Pi is connected to the internet and has the necessary peri
 
 ```bash
 sudo apt-get update
-sudo apt-get install -y python3-picamera2 python3-libcamera rpicam-apps libcamera-tools
+sudo apt-get install -y python3-picamera2 python3-libcamera python3-opencv python3-pyaudio portaudio19-dev rpicam-apps libcamera-tools
 rpicam-hello --list-cameras
 ```
 
@@ -95,7 +95,7 @@ cd raspi-remote-monitoring/raspi_client
 
 ### Step 3: Install Dependencies
 
-Install the required Python packages for the Raspberry Pi client. The `picamera2` dependency is provided by the `python3-picamera2` package installed in Step 1, so `pip` will skip reinstallation and use the system package. If you are developing off the Raspberry Pi, mock objects or the OpenCV fallback in `CameraController` will be used automatically.
+Install the required Python packages for the Raspberry Pi client. The `picamera2`, `cv2`, and `pyaudio` modules are provided via the apt packages installed in Step 1, so `pip` will skip rebuilding them. On non-Raspberry Pi platforms, the optional wheels listed in `requirements.txt` will be installed automatically.
 
 ```bash
 pip install -r requirements.txt

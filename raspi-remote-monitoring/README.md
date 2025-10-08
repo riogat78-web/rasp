@@ -45,7 +45,7 @@ raspi-remote-monitoring/
 - Camera stack packages:
    ```
    sudo apt-get update
-   sudo apt-get install -y python3-picamera2 python3-libcamera rpicam-apps libcamera-tools
+      sudo apt-get install -y python3-picamera2 python3-libcamera python3-opencv python3-pyaudio portaudio19-dev rpicam-apps libcamera-tools
    ```
 - Additional libraries and dependencies (see `server/pyproject.toml` and `raspi_client/requirements.txt`)
 
@@ -72,7 +72,12 @@ raspi-remote-monitoring/
    pip install -r requirements.txt
    ```
 4. Make sure the environment variables defined in `.env` (e.g. `SERVER_URL`, `CAMERA_STREAM_HOST`, `CAMERA_STREAM_PORT`) point to your FastAPI server.
-5. Run the client:
+5. If you are using a Raspberry Pi, confirm that `python3-opencv`, `python3-picamera2`, and `python3-pyaudio` import correctly:
+   ```
+   python -c "import cv2, picamera2, pyaudio"
+   ```
+   On development machines, the pip-installed wheels will satisfy these dependencies.
+6. Run the client:
    ```
    python -m app.agent
    ```

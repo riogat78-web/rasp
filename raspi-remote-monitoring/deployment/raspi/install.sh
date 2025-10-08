@@ -7,11 +7,11 @@ sudo apt-get update
 sudo apt-get upgrade -y
 
 # Install necessary dependencies
-sudo apt-get install -y python3 python3-pip python3-dev python3-venv
+sudo apt-get install -y python3 python3-pip python3-dev python3-venv portaudio19-dev
 
 # Install additional libraries for camera and audio functionalities
 sudo apt-get install -y libatlas-base-dev libavcodec-dev libavformat-dev libswscale-dev
-sudo apt-get install -y python3-libcamera python3-picamera2 rpicam-apps libcamera-tools
+sudo apt-get install -y python3-libcamera python3-picamera2 python3-opencv python3-pyaudio rpicam-apps libcamera-tools
 
 # Create a virtual environment for the Raspberry Pi client
 python3 -m venv ~/raspi_client_env
